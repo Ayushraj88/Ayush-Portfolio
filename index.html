@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="gradient-bg"></div>
+        <canvas id="particles"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text"></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <!-- <li><a href="#video-editing" class="nav-link">Video Editing</a></li> -->
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="hello-text">Hello, I'm</span>
+                    <span class="name-text">Ayush Raj</span>
+                </h1>
+                <div class="typing-container">
+                    <span class="typing-prefix">I'm a </span>
+                    <span class="typing-text"></span>
+                    <span class="cursor"></span>
+                </div>
+                <p class="hero-subtitle">Data enthusiast blending analytical insights with software development.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Contact Me</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="floating-elements">
+                <div class="float-element float-1"></div>
+                <div class="float-element float-2"></div>
+                <div class="float-element float-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+        <a href="https://drive.google.com/file/d/1q_1uK5_lipwu5biogHJe3tL5lX_i4gqn/preview" target="_blank"
+            class="btn btn-primary">
+            <span>Preview CV</span>
+            <i class="fas fa-eye"></i>
+        </a>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="./Formals.jpeg" alt="Ayush Raj" class="profile-img">
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="about-description">
+                        I am a driven Bachelor of Technology student in Computer Science and Engineering at Lovely
+                        Professional University. I specialize in Data Science, Analytics, and Software Development with
+                        a strong foundation in Python, SQL, and Machine Learning.
+                    </p>
+                    <p class="about-description">
+                        I am passionate about building data-driven solutions, whether it's through comprehensive
+                        dashboards, predictive modeling, or developing real-time AI tools. My diverse project experience
+                        ranges from crime trend analysis to fraud detection and interactive AI storytelling.
+                    </p>
+                    <p class="about-description">
+                        With a solid problem-solving mindset and an adaptable approach, I excel in leveraging data and
+                        code to uncover insights and build robust applications.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number">3+</h3>
+                            <p class="stat-label">Key Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">8+</h3>
+                            <p class="stat-label">Languages</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">4+</h3>
+                            <p class="stat-label">Certifications</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Languages & Frontend
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-card" data-skill="90">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <h4>Python</h4>
+                        </div>
+                        <div class="skill-card" data-skill="85">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <h4>SQL</h4>
+                        </div>
+                        <div class="skill-card" data-skill="80">
+                            <div class="skill-icon"><i class="fab fa-java"></i></div>
+                            <h4>Java</h4>
+                        </div>
+                        <div class="skill-card" data-skill="85">
+                            <div class="skill-icon"><i class="fab fa-cuttlefish"></i></div>
+                            <h4>C / C++</h4>
+                        </div>
+                        <div class="skill-card" data-skill="90">
+                            <div class="skill-icon"><i class="fab fa-js"></i></div>
+                            <h4>JavaScript</h4>
+                        </div>
+                        <div class="skill-card" data-skill="95">
+                            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                            <h4>HTML/CSS</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i>
+                        Data Science & Visualization
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                            <h4>Machine Learning</h4>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
+                            <h4>Power BI & Tableau</h4>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-cubes"></i></div>
+                            <h4>Pandas & NumPy</h4>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+                            <h4>Advanced Excel</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-brain"></i>
+                        Tools & Soft Skills
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                            <h4>Git</h4>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-users"></i></div>
+                            <h4>Team Player</h4>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-lightbulb"></i></div>
+                            <h4>Leadership</h4>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fas fa-sync-alt"></i></div>
+                            <h4>Adaptability</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="photo1.jpeg" alt="AI Story Generator">
+                        <div class="project-overlay">
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Story Generator</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <p class="project-description">
+                            Developed a web-based AI story generator using the Gemini API to create dynamic, genre-based
+                            stories. Implemented user input validation and customizable options like genre and length
+                            for better user experience. Built an intuitive front-end using HTML, CSS, and JavaScript,
+                            enabling seamless real-time story generation.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/Ayushraj88/AI-story-generator" class="project-link"
+                                target="_blank">
+                                <i class="fab fa-github"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="photo2.jpeg" alt="Crime Detection and Trend Analysis">
+                        <div class="project-overlay">
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Crime Detection & Trend Analysis</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Excel</span>
+                        </div>
+                        <p class="project-description">
+                            Multi-year crime trend analysis across U.S. states to identify hotspots and seasonal
+                            patterns. Features comprehensive dashboards using time-based metrics and location-based
+                            heatmaps.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/Ayushraj88/INT-375-Crime-Data-Analysis" class="project-link"
+                                target="_blank">
+                                <i class="fab fa-github"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="photo3.jpeg" alt="Data Analytics Training Dashboard">
+                        <div class="project-overlay">
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Data Analytics Training - W3Grads</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Excel</span>
+                            <span class="tech-tag">Power BI</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                        </div>
+                        <p class="project-description">
+                            Performed end-to-end data cleaning and exploratory analysis on Flipkart mobile sales using
+                            Excel, Python, and SQL. Applied ML models (KNN & Decision Tree) for classification and built
+                            an interactive Power BI dashboard for business insights.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/Ayushraj88/Flipkart_mobile_dataset_Analysis"
+                                class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <a href="https://drive.google.com/file/d/1B1GxULolQX-pUwB311y1QNeHFvKHZFd_/view?usp=drive_link"
+                    target="_blank" class="cert-link">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Data Analytics Training</h3>
+                            <p class="cert-issuer">W3Grads (Jun '25 - Jul '25)</p>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/140e7KNPJncE9njX3G5bGqu4yATEr0QUR/view?usp=drive_link"
+                    target="_blank" class="cert-link">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Oracle AI Foundation Associate</h3>
+                            <p class="cert-issuer">Oracle (Jan '26)</p>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/1hwn62ByWzNutSFnWDNP-tMLwgc8oUoS7/view?usp=drive_link"
+                    target="_blank" class="cert-link">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>ChatGPT-4 Prompt Engineering</h3>
+                            <p class="cert-issuer">Infosys (Aug '25)</p>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/1tF5Vdpo0HFM7WrvVwLXTc-ef4qS8_EQJ/view?usp=sharing"
+                    target="_blank" class="cert-link">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Cloud Computing</h3>
+                            <p class="cert-issuer">NPTEL (Dec '25)</p>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://drive.google.com/file/d/1rC2qS4eFeY6JwvOFPlHlzPsPJwh21NCd/view?usp=drive_link"
+                    target="_blank" class="cert-link">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Data Analytics Job Simulation</h3>
+                            <p class="cert-issuer">Deloitte (Dec '25)</p>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="achievements section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="achievements-content">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3 class="achievement-title">B.Tech in Computer Science and Engineering</h3>
+                        <p class="achievement-description">
+                            Lovely Professional University, Phagwara, Punjab (Aug 2023 - Present) | Current CGPA: 7.53
+                        </p>
+                        <div class="achievement-tags">
+                            <span class="tag">Education</span>
+                            <span class="tag">Engineering</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- High School -->
+                <div class="achievement-card" style="margin-top: 20px;">
+                    <div class="achievement-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3 class="achievement-title">+2 High School</h3>
+                        <p class="achievement-description">
+                            Jaynagar, Bihar (Apr 2021 - Mar 2022) | Percentage: 82.6%
+                        </p>
+                        <div class="achievement-tags">
+                            <span class="tag">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Matriculation -->
+                <div class="achievement-card" style="margin-top: 20px;">
+                    <div class="achievement-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3 class="achievement-title">Matriculation</h3>
+                        <p class="achievement-description">
+                            Indian Public School Madhubani, Bihar (Apr 2019 - Mar 2020) | Percentage: 80.4%
+                        </p>
+                        <div class="achievement-tags">
+                            <span class="tag">Matriculation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section">
+        <div class="container">
+            <h2 class="section-title">Achievements & Activities</h2>
+            <div class="achievements-content">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3 class="achievement-title">Hackathon Participant</h3>
+                        <p class="achievement-description">
+                            Participated in Hackathon organized by LPU Student Organization (Mar 2024). Demonstrated
+                            teamwork and problem-solving skills to build efficient solutions.
+                        </p>
+                        <div class="achievement-tags">
+                            <span class="tag">Hackathon</span>
+                            <span class="tag">Teamwork</span>
+                            <span class="tag">Coding</span>
+                            <a href="https://drive.google.com/file/d/1jZyDon_34gqZV0lyrGPoO9expuaoY6vS/view?usp=drive_link"
+                                class="tag" target="_blank" style="text-decoration: none; color: inherit;">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Have a project in mind or want to collaborate? Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:ayushraj140688@gmail.com">ayushraj140688@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+918863015617">+91 8863015617</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/ayushrajj/" target="_blank">Ayush Raj</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/Ayushraj88" target="_blank">Ayushraj88</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Ayush Raj. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/ayushrajj/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/Ayushraj88" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:ayushraj140688@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- CV Preview Modal -->
+    <div class="cv-modal" id="cvModal">
+        <div class="cv-modal-content">
+
+            <div class="cv-modal-header">
+                <h3>Ayush Raj - Resume</h3>
+
+                <div class="cv-modal-actions">
+                    <a href="https://drive.google.com/file/d/1q_1uK5_lipwu5biogHJe3tL5lX_i4gqn/view?usp=sharing"
+                        target="_blank" class="btn btn-primary">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                    <button class="cv-close-btn" id="cvCloseBtn">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="cv-modal-body">
+                <iframe src="https://drive.google.com/file/d/1q_1uK5_lipwu5biogHJe3tL5lX_i4gqn/preview" class="cv-frame"
+                    style="width: 100%; height: 70vh; border: none; border-radius: 8px;"></iframe>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
